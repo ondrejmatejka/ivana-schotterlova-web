@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ivana Schotterlová — Online rezervace | Coaching, Kondiční trénink &amp; Poradenství</title>
+  <meta
+    name="description"
+    content="Online rezervace termínů u Ivany Schotterlové — osobnostní a individuální coaching, komplexní kondiční trénink a poradenství přes Reservanto.cz."
+  />
+  <meta property="og:title" content="Ivana Schotterlová — Online rezervace" />
+  <meta
+    property="og:description"
+    content="Rezervujte si termín na osobnostní či individuální coaching, komplexní kondiční trénink nebo poradenství."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0d10" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#rezervace" class="brand" aria-label="Ivana Schotterlová — zpět nahoru">
+        <img
+          src="./assets/ivana-avatar.jpg"
+          alt="Ivana Schotterlová"
+          width="42"
+          height="42"
+          class="brand-avatar"
+        />
+        <span class="brand-name">Ivana Schotterlová</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Otevřít navigaci"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Hlavní navigace">
+        <ul class="nav-links">
+          <li><a href="#rezervace" class="nav-link">Rezervace</a></li>
+          <li><a href="#sluzby" class="nav-link">Služby</a></li>
+          <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+        <a href="#rezervace" class="btn btn-primary btn-sm" id="header-cta">
+          Vybrat termín
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Primary Booking-First Hero Section -->
+    <section class="hero-booking" id="rezervace" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="booking-layout">
+          <div class="booking-info">
+            <p class="hero-eyebrow">Osobnostní &amp; individuální coaching · Kondiční trénink · Poradenství</p>
+            <h1 class="hero-title" id="hero-heading">
+              Ivana<br />Schotterlová
+            </h1>
+            <p class="hero-lead">
+              Online rezervace termínů pro osobnostní i obecný coaching, komplexní kondiční trénink a individuální poradenství. Vyberte si službu a volný čas přímo v kalendáři.
+            </p>
+
+            <ol class="booking-steps">
+              <li class="booking-step">
+                <span class="step-num">1</span>
+                <div>
+                  <div class="step-title">Zvolte službu</div>
+                  <p class="step-text">Coaching (osobnostní, životní i sportovní), kondiční trénink nebo poradenství.</p>
+                </div>
+              </li>
+              <li class="booking-step">
+                <span class="step-num">2</span>
+                <div>
+                  <div class="step-title">Vyberte den a čas</div>
+                  <p class="step-text">Aktuálně volné termíny s možností osobního i online setkání.</p>
+                </div>
+              </li>
+              <li class="booking-step">
+                <span class="step-num">3</span>
+                <div>
+                  <div class="step-title">Okamžité potvrzení</div>
+                  <p class="step-text">Po odeslání obdržíte rekapitulaci rezervace e-mailem.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="hero-quick-links">
+              <a href="#sluzby" class="btn btn-secondary btn-sm" id="hero-services-btn">
+                Stručný přehled služeb
+              </a>
+            </div>
+
+            <div class="reservanto-note">
+              <strong>Rezervační systém:</strong> Připraveno pro napojení na
+              <a href="https://www.reservanto.cz" target="_blank" rel="noopener noreferrer">Reservanto.cz</a>.
+              Aktuálně běží interaktivní náhled (mock) — ostrý widget se aktivuje doplněním URL v <code>app.js</code>.
+            </div>
+          </div>
+
+          <div class="booking-widget-shell" id="reservanto-widget-shell">
+            <div class="widget-topbar">
+              <div class="widget-brand">
+                <span class="widget-brand-dot" aria-hidden="true"></span>
+                <span>Reservanto.cz · Ivana Schotterlová</span>
+              </div>
+              <span class="widget-mode-tag" id="widget-mode-tag">Demo náhled</span>
+            </div>
+            <div class="widget-body" id="reservanto-mount" aria-live="polite">
+              <!-- Rendered dynamically by app.js (mock or live Reservanto iframe) -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concise Reference Overview of Services -->
+    <section class="section section-services" id="sluzby" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">Přehled služeb</span>
+            <h2 class="section-title" id="services-heading">Oblasti spolupráce</h2>
+          </div>
+          <p class="section-subtitle">
+            Kliknutím na vybranou oblast se služba rovnou předvybere v rezervačním kalendáři výše.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 01 -->
+          <article class="service-card reveal" data-service-id="coaching">
+            <div class="service-top">
+              <span class="service-index">01</span>
+              <span class="service-meta">60 min · Osobně / Online</span>
+            </div>
+            <h3 class="service-title">Coaching</h3>
+            <p class="service-desc">
+              Osobnostní, životní, profesní i sportovní coaching. Prostor pro jasné cíle, rozhodování, práci s návyky a dlouhodobý osobní posun.
+            </p>
+            <ul class="service-points">
+              <li>Osobnostní rozvoj, priority a zvládání změn</li>
+              <li>Mentální odolnost, motivace a práce se stresem</li>
+              <li>Individuální vedení v osobním, pracovním i sportovním kontextu</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary service-cta"
+              data-book-service="coaching"
+              id="btn-book-coaching"
+            >
+              <span>Vybrat pro rezervaci</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="service-card reveal" data-service-id="kondicni-trenink">
+            <div class="service-top">
+              <span class="service-index">02</span>
+              <span class="service-meta">60 min · Individuální</span>
+            </div>
+            <h3 class="service-title">Komplexní kondiční trénink</h3>
+            <p class="service-desc">
+              Funkční silově-kondiční příprava stavějící na kvalitním pohybu, stabilitě a postupném rozvoji fyzické kondice.
+            </p>
+            <ul class="service-points">
+              <li>Silový rozvoj, kondice a energetické systémy</li>
+              <li>Mobilita, koordinace a prevence přetížení</li>
+              <li>Trénink přizpůsobený aktuální formě a cílům</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-secondary service-cta"
+              data-book-service="kondicni-trenink"
+              id="btn-book-conditioning"
+            >
+              <span>Vybrat pro rezervaci</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card reveal" data-service-id="poradenstvi">
+            <div class="service-top">
+              <span class="service-index">03</span>
+              <span class="service-meta">45 min · Osobně / Online</span>
+            </div>
+            <h3 class="service-title">Poradenství</h3>
+            <p class="service-desc">
+              Cílená konzultace v oblasti osobního rozvoje, životního stylu, pohybových návyků, tréninkového zatížení i regenerace.
+            </p>
+            <ul class="service-points">
+              <li>Konzultace osobních témat, rovnováhy a návyků</li>
+              <li>Zhodnocení tréninkového plánu a regenerace</li>
+              <li>Konkrétní doporučení a jasný další postup</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-secondary service-cta"
+              data-book-service="poradenstvi"
+              id="btn-book-consulting"
+            >
+              <span>Vybrat pro rezervaci</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Contact Footer -->
+  <footer class="site-footer" id="kontakt">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#rezervace" class="brand">
+            <img
+              src="./assets/ivana-avatar.jpg"
+              alt="Ivana Schotterlová"
+              width="42"
+              height="42"
+              class="brand-avatar"
+            />
+            <span class="brand-name">Ivana Schotterlová</span>
+          </a>
+          <p class="footer-tagline">
+            Osobnostní a individuální coaching, komplexní kondiční trénink a poradenství.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Kontakt</h3>
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:ivana@schotterlova.cz">ivana@schotterlova.cz</a>
+            </li>
+            <li>
+              <a href="tel:+420777000000">+420 777 000 000</a>
+            </li>
+            <li>Místo působení bude doplněno</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Rychlé odkazy</h3>
+          <ul class="contact-list">
+            <li><a href="#rezervace">Online rezervace</a></li>
+            <li><a href="#sluzby">Přehled služeb</a></li>
+            <li>
+              <a href="https://www.reservanto.cz" target="_blank" rel="noopener noreferrer">
+                Reservanto.cz
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year"></span> Ivana Schotterlová. Všechna práva vyhrazena.</span>
+        <span>Kontaktní údaje jsou ukázkové — upravitelné v <code>index.html</code>.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
